@@ -1,0 +1,5 @@
+package com.quiz.repo;
+
+public interface QuizRepo {
+
+}
